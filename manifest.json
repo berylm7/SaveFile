@@ -681,6 +681,166 @@
                       "savePath":  "%APPDATA%\\SEGA\\P5R\\Steam\\*\\savedata",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "hollow-knight-save",
+                      "name":  "Hollow Knight",
+                      "title":  "تخزينة القصة (user1.dat)",
+                      "steamAppId":  "367520",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+                      "author":  "ZW31H4NDR",
+                      "sourceUrl":  "https://github.com/ZW31H4NDR/saves",
+                      "version":  "1.0",
+                      "notes":  "تخزينة Hollow Knight أصلية لنسخة PC (Steam/GOG).",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/hollow-knight-save.zip",
+                      "sha256":  "3E760774913C4EA2EAB3330D00D234B5077526D17D7081C59CAEADC0F2773A10",
+                      "savePath":  "%USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "hollow-knight-silksong-save",
+                      "name":  "Hollow Knight: Silksong",
+                      "title":  "تخزينة أصلية مع نقاط استعادة",
+                      "steamAppId":  "1030300",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/header.jpg",
+                      "author":  "ZW31H4NDR",
+                      "sourceUrl":  "https://github.com/ZW31H4NDR/saves",
+                      "version":  "1.0",
+                      "notes":  "تتضمن user1.dat وshared.dat ونقاط الاستعادة Restore_Points.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/hollow-knight-silksong-save.zip",
+                      "sha256":  "DBD49F0007B5EE0F6546AA0F5833CE703F3ECD6EEBDE20609309109EFA7C7889",
+                      "savePath":  "%USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "dark-souls-iii-save",
+                      "name":  "DARK SOULS III",
+                      "title":  "ملف حفظ كامل (DS30000.sl2)",
+                      "steamAppId":  "374320",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "قد يتطلب DS3 التحقق من تطابق SteamID عند اللعب أونلاين — استخدمه أوفلاين فقط.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/dark-souls-iii-save.zip",
+                      "sha256":  "E4A1D6CDBADBF0C2418D5735980BE2436F1AC389DE8DFF205DC86D18A0B1D660",
+                      "savePath":  "%APPDATA%\\DarkSoulsIII\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "dark-souls-remastered-save",
+                      "name":  "DARK SOULS: REMASTERED",
+                      "title":  "ملف حفظ كامل (DRAKS0005.sl2)",
+                      "steamAppId":  "570940",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg",
+                      "author":  "Arseniy111-hub",
+                      "sourceUrl":  "https://github.com/Arseniy111-hub/MyGameSaves",
+                      "version":  "1.0",
+                      "notes":  "استخدمه أوفلاين لحماية حساب Steam.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/dark-souls-remastered-save.zip",
+                      "sha256":  "1F495F3B7DA229D1CBB547FEF89EF27F241C8399662DC868663136133E0FCF6E",
+                      "savePath":  "%DOCUMENTS%\\NBGI\\DARK SOULS REMASTERED\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "it-takes-two-save",
+                      "name":  "It Takes Two",
+                      "title":  "تخزينة القصة (SaveData.Nuts)",
+                      "steamAppId":  "1426210",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "تتيح اختيار الفصول التي تم الوصول إليها داخل اللعبة.",
+                      "tags":  [
+                                   "Co-op",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/it-takes-two-save.zip",
+                      "sha256":  "A00FDCE53837E3AC8E6530873599190255120CF2B522D5BB13BF3C58A2975312",
+                      "savePath":  "%LOCALAPPDATA%\\ItTakesTwo",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "dishonored-2-slot-04",
+                      "name":  "Dishonored 2",
+                      "title":  "نقطة حفظ 1 — SLOT04",
+                      "steamAppId":  "403640",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "يتضمن checkpoint.dat وgame.details وprofile.bin.",
+                      "tags":  [
+                                   "فصول",
+                                   "Slot 4"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/dishonored-2-slot-04.zip",
+                      "sha256":  "555FD6AF59951F53485C6AFE652FA7A328CFEADC0A8A4404EB256CCFD0FC9646",
+                      "savePath":  "%SAVED_GAMES%\\Arkane Studios\\Dishonored2\\base\\savegame",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "dishonored-2-slot-21",
+                      "name":  "Dishonored 2",
+                      "title":  "نقطة حفظ 2 — SLOT21",
+                      "steamAppId":  "403640",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "يتضمن checkpoint.dat وgame.details وprofile.bin.",
+                      "tags":  [
+                                   "فصول",
+                                   "Slot 21"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/dishonored-2-slot-21.zip",
+                      "sha256":  "95A691E9CFB59190A43136E50C8EF9292236EB7E533558E0E7B35D5EA985B6D1",
+                      "savePath":  "%SAVED_GAMES%\\Arkane Studios\\Dishonored2\\base\\savegame",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "borderlands-2-save",
+                      "name":  "Borderlands 2",
+                      "title":  "شخصية + ملف تعريف (save0001.sav)",
+                      "steamAppId":  "49520",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/49520/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "يتضمن save0001.sav وprofile.bin.",
+                      "tags":  [
+                                   "RPG",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/borderlands-2-save.zip",
+                      "sha256":  "CC9B45086A8548ADE67184493520B6FA5FE0B9A028BA809C729B91FCF9005974",
+                      "savePath":  "%DOCUMENTS%\\My Games\\Borderlands 2\\WillowGame\\SaveData\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
