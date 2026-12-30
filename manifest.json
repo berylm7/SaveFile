@@ -581,6 +581,106 @@
                       "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "cuphead-isle-2",
+                      "name":  "Cuphead",
+                      "title":  "تقدم متوسط — الجزيرة الثانية (10/70)",
+                      "steamAppId":  "268910",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg",
+                      "author":  "uiowill / SaveCuphead",
+                      "sourceUrl":  "https://github.com/uiowill/SaveCuphead",
+                      "version":  "1.0",
+                      "notes":  "حفظ يحتوي على 10 مراحل مكتملة مع توافق إضافة DLC.",
+                      "tags":  [
+                                   "Mid-Game",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/cuphead-isle-2.zip",
+                      "sha256":  "B10E5623668017917C7C96151A4C9CC50A111CF0D1B7595493327728A5801FA8",
+                      "savePath":  "%APPDATA%\\Cuphead",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "cuphead-isle-3",
+                      "name":  "Cuphead",
+                      "title":  "تقدم متقدم — الجزيرة الثالثة (19/51)",
+                      "steamAppId":  "268910",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg",
+                      "author":  "topherseance / cuphead_saves",
+                      "sourceUrl":  "https://github.com/topherseance/cuphead_saves",
+                      "version":  "1.0",
+                      "notes":  "حفظ يحتوي على 19 مرحلة مكتملة حتى الجزيرة الثالثة.",
+                      "tags":  [
+                                   "Isle 3",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/cuphead-isle-3.zip",
+                      "sha256":  "083832966618E4C3A187A944EC43990072FD33965CC5D2BC6EA2006A2734A3BD",
+                      "savePath":  "%APPDATA%\\Cuphead",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "cuphead-late-game",
+                      "name":  "Cuphead",
+                      "title":  "ما قبل النهاية — Inkwell Hell (33/51)",
+                      "steamAppId":  "268910",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg",
+                      "author":  "EvgeniyShilov / CupheadSaves",
+                      "sourceUrl":  "https://github.com/EvgeniyShilov/CupheadSaves",
+                      "version":  "1.0",
+                      "notes":  "حفظ يحتوي على 33 مرحلة مكتملة — جاهز لمواجهات النهاية.",
+                      "tags":  [
+                                   "Late-Game",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/cuphead-late-game.zip",
+                      "sha256":  "12DA63B1C28517EF78CB393AA13CEC046B35E825C8DF4C898785CB4F7AE6662A",
+                      "savePath":  "%APPDATA%\\Cuphead",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "batman-arkham-origins-save",
+                      "name":  "Batman: Arkham Origins",
+                      "title":  "حفظ قصة — القالب الأول (Slot 1)",
+                      "steamAppId":  "209000",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209000/header.jpg",
+                      "author":  "LittleYoungBlud",
+                      "sourceUrl":  "https://github.com/LittleYoungBlud/Arkham-origins-save",
+                      "version":  "1.0",
+                      "notes":  "يتضمن SpSave_v2_0.sgd وprofileSP.bin وSHARED.SWP.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/batman-arkham-origins-save.zip",
+                      "sha256":  "417785A797ABD1BE9E836837466BB7E4C9374D8AFD959076410D1799F5AFCE75",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "persona-5-royal-story-pack",
+                      "name":  "Persona 5 Royal",
+                      "title":  "حزمة 8 خانات حفظ (Kaneshiro / Futaba)",
+                      "steamAppId":  "1687950",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg",
+                      "author":  "muniif10",
+                      "sourceUrl":  "https://github.com/muniif10/persona-5-royal-save",
+                      "version":  "1.0",
+                      "notes":  "تحتوي على 8 خانات حفظ متسلسلة (DATA01 إلى DATA08) تشمل آرك Kaneshiro وآرك Futaba.",
+                      "tags":  [
+                                   "Story",
+                                   "8 Slots"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/persona-5-royal-story-pack.zip",
+                      "sha256":  "5F8848F466453CBC3D39084B51E56393D23FC1EA2DEF395AFCC3E25B456FFDE1",
+                      "savePath":  "%APPDATA%\\SEGA\\P5R\\Steam\\*\\savedata",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
