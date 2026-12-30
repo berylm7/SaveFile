@@ -841,6 +841,166 @@
                       "savePath":  "%DOCUMENTS%\\My Games\\Borderlands 2\\WillowGame\\SaveData\\*",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "sekiro-ng-plus-save",
+                      "name":  "Sekiro: Shadows Die Twice",
+                      "title":  "ملف حفظ مكتمل — NG+",
+                      "steamAppId":  "814380",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+                      "author":  "Arseniy111-hub",
+                      "sourceUrl":  "https://github.com/Arseniy111-hub/MyGameSaves",
+                      "version":  "1.0",
+                      "notes":  "تخزينة NG+ مكتملة (S0000.sl2) تتيح مواجهة جميع الزعماء وإعادة القصة.",
+                      "tags":  [
+                                   "NG+",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/sekiro-ng-plus-save.zip",
+                      "sha256":  "89FF43175B1970942FB399B54E0F3F25B0630BC3B7108764BF1B1C668B7CD4FF",
+                      "savePath":  "%APPDATA%\\Sekiro\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "god-of-war-save",
+                      "name":  "God of War",
+                      "title":  "ملف حفظ القصة (game.sav)",
+                      "steamAppId":  "1593500",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ كامل لنسخة PC (Steam/Epic).",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/god-of-war-save.zip",
+                      "sha256":  "B88E39EBE4CE48D4BB045639A306BDE8718AC57A88744A39052CD1E108ACE59E",
+                      "savePath":  "%SAVED_GAMES%\\God of War\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "devil-may-cry-5-save",
+                      "name":  "Devil May Cry 5",
+                      "title":  "ملف حفظ كامل (data000.bin)",
+                      "steamAppId":  "601150",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "يفتح المهمات والشخصيات داخل اللعبة.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/devil-may-cry-5-save.zip",
+                      "sha256":  "3734AC6A837FA6044207C2659197002CD4A3763ACD06120FF7AACD2B9081ECB3",
+                      "savePath":  "%STEAM_REMOTE%\\win64_save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "kcd2-save-1",
+                      "name":  "Kingdom Come: Deliverance II",
+                      "title":  "نقطة تقدم 1 — Playline 0 (Save 466)",
+                      "steamAppId":  "1771300",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "تخزينة متقدمة من مسار Playline 0.",
+                      "tags":  [
+                                   "فصول",
+                                   "RPG"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/kcd2-save-1.zip",
+                      "sha256":  "F7CDDC3AEB8D49C3CA1F6DD1586B88C349BC4128F9FEC26D26401F43FE94ABE7",
+                      "savePath":  "%SAVED_GAMES%\\kingdomcome2\\saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "kcd2-save-2",
+                      "name":  "Kingdom Come: Deliverance II",
+                      "title":  "نقطة تقدم 2 — Playline 1 (Save 820)",
+                      "steamAppId":  "1771300",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "تخزينة منتصف/متقدمة من مسار Playline 1.",
+                      "tags":  [
+                                   "فصول",
+                                   "RPG"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/kcd2-save-2.zip",
+                      "sha256":  "60C11A1D3100263557ACE14CB935A357DF2E88B11EEF62942810BFE13F908716",
+                      "savePath":  "%SAVED_GAMES%\\kingdomcome2\\saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "kcd2-save-3",
+                      "name":  "Kingdom Come: Deliverance II",
+                      "title":  "نقطة تقدم 3 — Playline 1 (Save 933)",
+                      "steamAppId":  "1771300",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "تخزينة متأخرة من مسار Playline 1.",
+                      "tags":  [
+                                   "فصول",
+                                   "RPG"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/kcd2-save-3.zip",
+                      "sha256":  "9F4E851CEB387B32B35AAC88E8D81C05ADAC5E453F49D2E00250713CC402B1E0",
+                      "savePath":  "%SAVED_GAMES%\\kingdomcome2\\saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "fallout-4-save",
+                      "name":  "Fallout 4",
+                      "title":  "تخزينة متقدمة (Level 77 + بداية جديدة)",
+                      "steamAppId":  "377160",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "تحتوي على Save161 (مستوى 77) وAutosave2 (بداية القصة).",
+                      "tags":  [
+                                   "RPG",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/fallout-4-save.zip",
+                      "sha256":  "E50433A37AC4E15F30B4647CAF54CEAA3004E1078CFBB97BAF6DF914285AFAE4",
+                      "savePath":  "%DOCUMENTS%\\My Games\\Fallout4\\Saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "skyrim-se-save",
+                      "name":  "Skyrim Special Edition",
+                      "title":  "تخزينة متقدمة (Level 113 — Save 1964)",
+                      "steamAppId":  "489830",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "شخصية مستوى 113 (Riften World + Solstheim).",
+                      "tags":  [
+                                   "RPG",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/skyrim-se-save.zip",
+                      "sha256":  "495F1F1C4918753D36B90103B4086E8B50E7ACD60C1B95250761608BA08AAA4A",
+                      "savePath":  "%DOCUMENTS%\\My Games\\Skyrim Special Edition\\Saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
