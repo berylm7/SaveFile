@@ -1121,6 +1121,26 @@
                       "savePath":  "%DOCUMENTS%\\My Games\\NieR_Automata",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "subnautica-slot-0",
+                      "name":  "Subnautica",
+                      "title":  "تخزينة عالم متقدمة (slot0000)",
+                      "steamAppId":  "264710",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
+                      "author":  "BarryWin",
+                      "sourceUrl":  "https://github.com/BarryWin/subnautica-saves",
+                      "version":  "1.0",
+                      "notes":  "تُثبَّت داخل مجلد SNAppData\\SavedGames.",
+                      "tags":  [
+                                   "Survival",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/subnautica-slot-0.zip",
+                      "sha256":  "49E2D983CF5D7CED2A4BF900DF3C05B9C1305CF785349654634F896DAB5224AF",
+                      "savePath":  "%GAME_DIR%\\SNAppData\\SavedGames",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
