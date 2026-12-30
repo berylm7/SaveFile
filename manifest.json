@@ -1,5 +1,326 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
-  "saves": []
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-30",
+    "saves":  [
+                  {
+                      "id":  "rdr2-chapter-2",
+                      "name":  "Red Dead Redemption 2",
+                      "title":  "الفصل الثاني — Chapter 2",
+                      "steamAppId":  "1174180",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+                      "author":  "Raizedd / RDR2-Saves-DB",
+                      "sourceUrl":  "https://github.com/Raizedd/RDR2-Saves-DB/releases/tag/chapter-2",
+                      "version":  "1.0",
+                      "notes":  "بداية الفصل الثاني (Horseshoe Overlook). أوقف Steam Cloud وRockstar Cloud مؤقتاً قبل التثبيت.",
+                      "tags":  [
+                                   "Chapter 2",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rdr2-chapter-2.zip",
+                      "sha256":  "64B2478144FB610735B4C034B4AE9782E0B6E4919E29F6FDF6C63E783C064882",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "rdr2-chapter-3",
+                      "name":  "Red Dead Redemption 2",
+                      "title":  "الفصل الثالث — Chapter 3",
+                      "steamAppId":  "1174180",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+                      "author":  "Raizedd / RDR2-Saves-DB",
+                      "sourceUrl":  "https://github.com/Raizedd/RDR2-Saves-DB/releases/tag/chapter-3",
+                      "version":  "1.0",
+                      "notes":  "بداية الفصل الثالث (Clemens Point). أوقف Steam Cloud وRockstar Cloud مؤقتاً قبل التثبيت.",
+                      "tags":  [
+                                   "Chapter 3",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rdr2-chapter-3.zip",
+                      "sha256":  "3BE971A61EA30451BACB96ED41D9ECDDE9BD97BEC51747E96A6636CEB6533EB0",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "rdr2-chapter-4",
+                      "name":  "Red Dead Redemption 2",
+                      "title":  "الفصل الرابع — Chapter 4",
+                      "steamAppId":  "1174180",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+                      "author":  "Raizedd / RDR2-Saves-DB",
+                      "sourceUrl":  "https://github.com/Raizedd/RDR2-Saves-DB/releases/tag/chapter-4",
+                      "version":  "1.0",
+                      "notes":  "بداية الفصل الرابع (Shady Belle / Saint Denis). أوقف Steam Cloud وRockstar Cloud مؤقتاً قبل التثبيت.",
+                      "tags":  [
+                                   "Chapter 4",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rdr2-chapter-4.zip",
+                      "sha256":  "8720D6CDE0CF03606D6965BF94702C2404526BBF02232BA6275F7FC0DEED6E17",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "rdr2-chapter-5",
+                      "name":  "Red Dead Redemption 2",
+                      "title":  "الفصل الخامس — Chapter 5",
+                      "steamAppId":  "1174180",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+                      "author":  "Raizedd / RDR2-Saves-DB",
+                      "sourceUrl":  "https://github.com/Raizedd/RDR2-Saves-DB/releases/tag/chapter-5",
+                      "version":  "1.0",
+                      "notes":  "بداية الفصل الخامس (Guarma). أوقف Steam Cloud وRockstar Cloud مؤقتاً قبل التثبيت.",
+                      "tags":  [
+                                   "Chapter 5",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rdr2-chapter-5.zip",
+                      "sha256":  "FA5449E51DAAE1DDF9643F806E2CF77C9306EB435BB26F8DFDDDEDCFEB671904",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "rdr2-chapter-6",
+                      "name":  "Red Dead Redemption 2",
+                      "title":  "الفصل السادس — Chapter 6",
+                      "steamAppId":  "1174180",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+                      "author":  "Raizedd / RDR2-Saves-DB",
+                      "sourceUrl":  "https://github.com/Raizedd/RDR2-Saves-DB/releases/tag/chapter-6",
+                      "version":  "1.0",
+                      "notes":  "بداية الفصل السادس (Beaver Hollow). أوقف Steam Cloud وRockstar Cloud مؤقتاً قبل التثبيت.",
+                      "tags":  [
+                                   "Chapter 6",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rdr2-chapter-6.zip",
+                      "sha256":  "67F227809A261E24CF535710D754DB7A205D9EF7AD6809BFA957F8C4B8A1E4FC",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "rdr2-epilogue-1",
+                      "name":  "Red Dead Redemption 2",
+                      "title":  "الخاتمة 1 — Epilogue Part 1",
+                      "steamAppId":  "1174180",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+                      "author":  "Raizedd / RDR2-Saves-DB",
+                      "sourceUrl":  "https://github.com/Raizedd/RDR2-Saves-DB/releases/tag/epilogue-1",
+                      "version":  "1.0",
+                      "notes":  "بداية الخاتمة — الجزء الأول (Pronghorn Ranch). أوقف Steam Cloud وRockstar Cloud مؤقتاً قبل التثبيت.",
+                      "tags":  [
+                                   "Epilogue",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rdr2-epilogue-1.zip",
+                      "sha256":  "B53FB629FB6272A0B55BB20F400AC8C935CD9E2E790F4FE02F358AD09695448C",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "rdr2-epilogue-2",
+                      "name":  "Red Dead Redemption 2",
+                      "title":  "الخاتمة 2 — Epilogue Part 2",
+                      "steamAppId":  "1174180",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+                      "author":  "Raizedd / RDR2-Saves-DB",
+                      "sourceUrl":  "https://github.com/Raizedd/RDR2-Saves-DB/releases/tag/epilogue-2",
+                      "version":  "1.0",
+                      "notes":  "بداية الخاتمة — الجزء الثاني (Beecher\u0027s Hope). أوقف Steam Cloud وRockstar Cloud مؤقتاً قبل التثبيت.",
+                      "tags":  [
+                                   "Epilogue",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rdr2-epilogue-2.zip",
+                      "sha256":  "7D8E672922538CFC3055B51E71854E31F7017C63083916F151875F5AC8F6B4CF",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "rdr2-post-epilogue",
+                      "name":  "Red Dead Redemption 2",
+                      "title":  "ما بعد الخاتمة — Post Epilogue",
+                      "steamAppId":  "1174180",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+                      "author":  "Raizedd / RDR2-Saves-DB",
+                      "sourceUrl":  "https://github.com/Raizedd/RDR2-Saves-DB/releases/tag/post-epilogue",
+                      "version":  "1.0",
+                      "notes":  "بعد إنهاء القصة الرئيسية والخاتمة. أوقف Steam Cloud وRockstar Cloud مؤقتاً قبل التثبيت.",
+                      "tags":  [
+                                   "Post-Game",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rdr2-post-epilogue.zip",
+                      "sha256":  "253398805353D343C0019538E2A34B6F5B48CA6C38FD661BAFA80A83B066E79A",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "007-first-light-ch3",
+                      "name":  "007 First Light",
+                      "title":  "الفصل الثالث — All the Time in the World",
+                      "steamAppId":  "3768760",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg",
+                      "author":  "yasmeen2001234",
+                      "sourceUrl":  "https://github.com/yasmeen2001234/game-save-collection",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ لبداية الفصل الثالث.",
+                      "tags":  [
+                                   "Chapter 3",
+                                   "فصول"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/007-first-light-ch3.zip",
+                      "sha256":  "8EA37EC8A732D967A5F46BD37F21ACBEFAD021242985E46FFC315CBA9160CEE8",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "007-first-light-end",
+                      "name":  "007 First Light",
+                      "title":  "نهاية القصة — Story End",
+                      "steamAppId":  "3768760",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg",
+                      "author":  "yasmeen2001234",
+                      "sourceUrl":  "https://github.com/yasmeen2001234/game-save-collection",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ عند نهاية القصة.",
+                      "tags":  [
+                                   "End",
+                                   "نهاية"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/007-first-light-end.zip",
+                      "sha256":  "31C1B4E7F818DDD1A4AEB3487C9B52A34A2F2B01B2378C7F22EDABB92417CD32",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-old-country-save",
+                      "name":  "Mafia: The Old Country",
+                      "title":  "تقدم القصة والتجميعات",
+                      "steamAppId":  "1941540",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/header.jpg",
+                      "author":  "yasmeen2001234",
+                      "sourceUrl":  "https://github.com/yasmeen2001234/game-save-collection",
+                      "version":  "1.0",
+                      "notes":  "يتضمن StoryProgression وFreerideProgression وCollectibles.",
+                      "tags":  [
+                                   "Story",
+                                   "Collectibles"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-old-country-save.zip",
+                      "sha256":  "3CF1A3E6DEB5435F79165A1E483D7AC42A8E63215E08B60CB05C3A2FC2A746D6",
+                      "savePath":  "%LOCALAPPDATA%\\Hangar 13 Games\\Mafia The Old Country\\SavedGames\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "resident-evil-5-save",
+                      "name":  "Resident Evil 5",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "21690",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يفتح الفصول والمحتويات داخل اللعبة.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/resident-evil-5-save.zip",
+                      "sha256":  "FB50A8A4ED68BC3CCC3788B2AC6C1A66F8775D78DAE3B34600EBBAE62A68DA86",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "resident-evil-6-save",
+                      "name":  "Resident Evil 6",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "221040",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يفتح الفصول والحملات داخل اللعبة.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/resident-evil-6-save.zip",
+                      "sha256":  "8490F70B22BF234FE05EBE18DD68C0C3242370A93501097E024B26B008820836",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "re-revelations-save",
+                      "name":  "Resident Evil Revelations",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "222480",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ كامل لنسخة Steam PC.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/re-revelations-save.zip",
+                      "sha256":  "E4042BC6EBADCF90928FDDA80D5B2C0E678D97F991A8DDFFB5E23AEE12E27CC9",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "nioh-1-save",
+                      "name":  "Nioh: Complete Edition",
+                      "title":  "ملف حفظ كامل — Complete Save",
+                      "steamAppId":  "485510",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/485510/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يتضمن SAVEDATA00 وSYSTEMSAVEDATA00 لنسخة PC.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nioh-1-save.zip",
+                      "sha256":  "9A10617F25F299E0CEB87AC3EA340551AB0A27B079D5874F5DDCAB51A67D4145",
+                      "savePath":  "%DOCUMENTS%\\KoeiTecmo\\NIOH\\Savedata\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "nioh-2-save",
+                      "name":  "Nioh 2: Complete Edition",
+                      "title":  "ملف حفظ كامل — Complete Save",
+                      "steamAppId":  "1325200",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يتضمن SAVEDATA00 وSYSTEMSAVEDATA00 لنسخة PC.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nioh-2-save.zip",
+                      "sha256":  "543D1270AC67B8612CE8AB34ED2B21E2D73D085773A823B20E24F2640F4DDF32",
+                      "savePath":  "%DOCUMENTS%\\KoeiTecmo\\NIOH2\\Savedata\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  }
+              ]
 }
