@@ -1001,6 +1001,126 @@
                       "savePath":  "%DOCUMENTS%\\My Games\\Skyrim Special Edition\\Saves",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "ori-will-of-the-wisps-save",
+                      "name":  "Ori and the Will of the Wisps",
+                      "title":  "ملف حفظ القصة (saveFile0.uberstate)",
+                      "steamAppId":  "1057090",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057090/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "تخزينة Ori and the Will of the Wisps لنسخة PC.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/ori-will-of-the-wisps-save.zip",
+                      "sha256":  "CA869B833C42ACC90FDC0E6EC38DC8FD97FC1414857316594C9A1E3A5E9B96DC",
+                      "savePath":  "%LOCALAPPDATA%\\Ori and the Will of The Wisps",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "batman-arkham-knight-save",
+                      "name":  "Batman: Arkham Knight",
+                      "title":  "ملف حفظ القصة — Slot 1 (BAK1Save0x0.sgd)",
+                      "steamAppId":  "208650",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208650/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "تم تجهيز ملفات BAK1Save0x0.sgd وBAK1Save0x1.sgd مباشرة لمجلد Steam remote.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/batman-arkham-knight-save.zip",
+                      "sha256":  "54305CBFAF86F1A76330ACDD992ECB0ABC06D3EAFF0421CA10235BB044594E12",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "gta-sa-de-early-mid",
+                      "name":  "GTA: San Andreas",
+                      "title":  "حفظ البداية والمنتصف (Slots 1–3)",
+                      "steamAppId":  "1547000",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547000/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "تحتوي على GTASAsf1.sav وGTASAsf2.sav وGTASAsf3.sav لنسخة Definitive Edition.",
+                      "tags":  [
+                                   "فصول",
+                                   "DE"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/gta-sa-de-early-mid.zip",
+                      "sha256":  "8E6A444725FEC526EF2C266AA1F378D00ED23E7F8DDECEB0B724DFE803EE19DF",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "gta-sa-de-late",
+                      "name":  "GTA: San Andreas",
+                      "title":  "حفظ متقدم والنهاية (Slots 8–10)",
+                      "steamAppId":  "1547000",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547000/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "تحتوي على GTASAsf8.sav وGTASAsf9.sav وGTASAsf10.sav لنسخة Definitive Edition.",
+                      "tags":  [
+                                   "فصول",
+                                   "DE"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/gta-sa-de-late.zip",
+                      "sha256":  "30F6C903F4AE834E6A692AD19FCE50A19BE4F1B569E8606A886409786F41EA0A",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "far-cry-2-saves",
+                      "name":  "Far Cry 2",
+                      "title":  "حزمة 5 نقاط حفظ متسلسلة",
+                      "steamAppId":  "19900",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/19900/header.jpg",
+                      "author":  "Lyrx997",
+                      "sourceUrl":  "https://github.com/Lyrx997/savegames",
+                      "version":  "1.0",
+                      "notes":  "5 ملفات حفظ متدرجة داخل اللعبة.",
+                      "tags":  [
+                                   "فصول",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/far-cry-2-saves.zip",
+                      "sha256":  "EDA5551876BF363667A860578A8B7D4372F41A4775AEB853475C642F39D5AFB0",
+                      "savePath":  "%DOCUMENTS%\\My Games\\Far Cry 2\\Saved Games",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "nier-automata-save",
+                      "name":  "NieR:Automata",
+                      "title":  "ملف حفظ القصة (SlotData_0.dat)",
+                      "steamAppId":  "524220",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg",
+                      "author":  "Lyrx997",
+                      "sourceUrl":  "https://github.com/Lyrx997/savegames",
+                      "version":  "1.0",
+                      "notes":  "يتضمن SlotData_0.dat وGameData.dat لنسخة PC.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nier-automata-save.zip",
+                      "sha256":  "E2B5CB82CB60749353BE91567060282E3254021E941EFE4BF2F72EC03D8781C1",
+                      "savePath":  "%DOCUMENTS%\\My Games\\NieR_Automata",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
