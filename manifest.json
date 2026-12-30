@@ -231,7 +231,7 @@
                       "author":  "GhostlyDark",
                       "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
                       "version":  "1.0",
-                      "notes":  "يفتح الفصول والمحتويات داخل اللعبة.",
+                      "notes":  "يفتح جميع الفصول (Chapter Select) والصعوبات والأسلحة داخل اللعبة.",
                       "tags":  [
                                    "Complete",
                                    "PC"
@@ -251,7 +251,7 @@
                       "author":  "GhostlyDark",
                       "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
                       "version":  "1.0",
-                      "notes":  "يفتح الفصول والحملات داخل اللعبة.",
+                      "notes":  "يفتح جميع الحملات والفصول (Chapter Select) داخل اللعبة.",
                       "tags":  [
                                    "Complete",
                                    "PC"
@@ -271,7 +271,7 @@
                       "author":  "GhostlyDark",
                       "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
                       "version":  "1.0",
-                      "notes":  "ملف حفظ كامل لنسخة Steam PC.",
+                      "notes":  "حفظ مكتمل لنسخة Steam PC — يفتح كل الفصول والمحتويات داخل اللعبة.",
                       "tags":  [
                                    "Complete",
                                    "PC"
@@ -291,7 +291,7 @@
                       "author":  "GhostlyDark",
                       "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
                       "version":  "1.0",
-                      "notes":  "يتضمن SAVEDATA00 وSYSTEMSAVEDATA00 لنسخة PC.",
+                      "notes":  "حفظ كامل يتيح اختيار وإعادة جميع المهمات والفصول داخل اللعبة (SAVEDATA00 + SYSTEMSAVEDATA00).",
                       "tags":  [
                                    "Complete",
                                    "PC"
@@ -311,7 +311,7 @@
                       "author":  "GhostlyDark",
                       "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
                       "version":  "1.0",
-                      "notes":  "يتضمن SAVEDATA00 وSYSTEMSAVEDATA00 لنسخة PC.",
+                      "notes":  "حفظ كامل يتيح اختيار وإعادة جميع المهمات والفصول داخل اللعبة (SAVEDATA00 + SYSTEMSAVEDATA00).",
                       "tags":  [
                                    "Complete",
                                    "PC"
@@ -319,6 +319,266 @@
                       "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nioh-2-save.zip",
                       "sha256":  "543D1270AC67B8612CE8AB34ED2B21E2D73D085773A823B20E24F2640F4DDF32",
                       "savePath":  "%DOCUMENTS%\\KoeiTecmo\\NIOH2\\Savedata\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-01-prologue",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "المقدمة — Why Take the Chance",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "بداية القصة (المهمة 1). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-01-prologue.zip",
+                      "sha256":  "D61EFB35B61D1F3E338C44DEA729C3805F7F66932D2C9F40CCBF10E74EA2AED2",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-02-heist",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "بعد السطو — Never Going to Be Over",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "بداية الانطلاقة بعد المقدمة (المهمة 6). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-02-heist.zip",
+                      "sha256":  "AFDE835E169F61AC781754863FF2E8FFCA7E810963A5194B856B55F813379978",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-03-cassandra",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "آرك كاساندرا — A Friend in Jesus",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "لقاء الأب جيمس وبداية السيطرة (المهمة 10). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-03-cassandra.zip",
+                      "sha256":  "5731A412D8EA37C0172941E5A25640A84041D127E99A864AA62E18984F7886FB",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-04-vito",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "آرك فيتو — Save Vito",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "العمل مع Vito Scaletta (المهمة 17). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-04-vito.zip",
+                      "sha256":  "70C0754FA3A107D9928C46F00F9AD103D4E553D116DA1E47D93AB6984DF4875E",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-05-burke",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "آرك بيرك — Meet Burke",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "لقاء Thomas Burke في Pointe Verdun (المهمة 22). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-05-burke.zip",
+                      "sha256":  "DF5035A7D0E1ADEFBCD750654FF8A141F3F952D7E6B2E4C3714CB357A9D6BACC",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-06-grecco",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "معركة الجزار — Kill The Butcher",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "نهاية السيطرة على منطقة River Row (المهمة 29). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-06-grecco.zip",
+                      "sha256":  "98AA0DC70A8D4E26FFEDD157901CD0082272B28758C1677246B1C7D69BF7B18C",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-07-pagani",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "فرانك باجاني — Frank Pagani",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "استهداف Frank Pagani في Tickfaw Harbor (المهمة 38). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-07-pagani.zip",
+                      "sha256":  "0F2C0F381069154C065CB068DC823788826F9F4865D623032B23B1F6684AEC39",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-08-derazio",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "توني ديرازيو — Tony Derazio",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "مواجهة Tony Derazio في Downtown (المهمة 48). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-08-derazio.zip",
+                      "sha256":  "CEEF011B50AA80BA1A7916E63706BA8776A91A5C971CBAC04ED95CC80426118A",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-09-olivia",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "أوليفيا ماركانو — Olivia Marcano",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "مواجهة Olivia Marcano في Frisco Fields (المهمة 69). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-09-olivia.zip",
+                      "sha256":  "EC7706F79E1CFC57E220F0F002E3A0490E332257DBD6AA428226AA5B00256CE9",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-10-tommy",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "تومي ماركانو — Tommy Marcano",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "مواجهة Tommy Marcano في Southdowns (المهمة 80). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-10-tommy.zip",
+                      "sha256":  "53EC8A0B647F24B2DAF58ACA27B77D25529A0710AFD4F40996AF4D816B01B232",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-11-lou",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "لو ماركانو — Lou Marcano",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "مواجهة Lou Marcano في French Ward (المهمة 89). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-11-lou.zip",
+                      "sha256":  "E7BA876ADDCF39A820E4E63EA07E7B7904EAB339B35395D142BDA339169F259D",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-12-finale",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "النهاية — Kill Sal Marcano",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "المهمة قبل الأخيرة ومواجهة Sal Marcano (المهمة 92). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-12-finale.zip",
+                      "sha256":  "B144397E55633A795E05AF15866A3EEB9630185B8841FED21996E0B6A0417073",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mafia-3-de-13-ending",
+                      "name":  "Mafia III: Definitive Edition",
+                      "title":  "ما بعد النهاية — Leave New Bordeaux",
+                      "steamAppId":  "360430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg",
+                      "author":  "FarmehrF / Mafia3-SaveHelp",
+                      "sourceUrl":  "https://github.com/FarmehrF/Mafia3-SaveHelp",
+                      "version":  "1.0",
+                      "notes":  "بعد إنهاء القصة الرئيسية (المهمة 93). يحتوي على save0/save1/save2.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mafia-3-de-13-ending.zip",
+                      "sha256":  "9B3DF19D746279C20ECA19F77D3DC760EF83378991E2E3F789C38DE8C8934054",
+                      "savePath":  "%LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\*\\gamesaves\\default\\aslot",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
                   }
