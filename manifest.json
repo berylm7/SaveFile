@@ -1381,6 +1381,86 @@
                       "savePath":  "%STEAM_REMOTE%",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "nfs-most-wanted-2012-save",
+                      "name":  "Need for Speed: Most Wanted (2012)",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "1262560",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262560/header.jpg",
+                      "author":  "Lyrx997",
+                      "sourceUrl":  "https://github.com/Lyrx997/savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ التقدم (MUD.29.NFS13Save) بدون ملف النسخ الاحتياطي.",
+                      "tags":  [
+                                   "Racing",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nfs-most-wanted-2012-save.zip",
+                      "sha256":  "E788936ED407E56ACEFEDD19C6FE02205E55CB59C0DB6354E70BE068533433A8",
+                      "savePath":  "%DOCUMENTS%\\Criterion Games\\Need For Speed(TM) Most Wanted\\Save\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  false
+                  },
+                  {
+                      "id":  "nfs-hot-pursuit-2010-save",
+                      "name":  "Need for Speed: Hot Pursuit (2010)",
+                      "title":  "ملف حفظ التقدم (MUD.7.NFS11Save)",
+                      "steamAppId":  "47870",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47870/header.jpg",
+                      "author":  "Lyrx997",
+                      "sourceUrl":  "https://github.com/Lyrx997/savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ التقدم فقط (بدون ملف إعدادات التحكم).",
+                      "tags":  [
+                                   "Racing",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nfs-hot-pursuit-2010-save.zip",
+                      "sha256":  "1E18FEF60A2FDCAC8F1CA2BA4B2AFE9247B5F787AF257D7397A366CC1727F5E8",
+                      "savePath":  "%DOCUMENTS%\\Criterion Games\\Need for Speed(TM) Hot Pursuit\\Save\\Default",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  false
+                  },
+                  {
+                      "id":  "nfs-heat-save",
+                      "name":  "Need for Speed Heat",
+                      "title":  "ملف حفظ مكتمل + تصاميم (Wraps)",
+                      "steamAppId":  "1222680",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222680/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يتضمن ملف الحفظ الرئيسي ومجلد التصاميم (SaveGame\\\\savegame + wraps).",
+                      "tags":  [
+                                   "Racing",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nfs-heat-save.zip",
+                      "sha256":  "995830E99054974CBC5C886A9153AE14EFD2A9BBF477DAB28BE93AC86DC7D831",
+                      "savePath":  "%DOCUMENTS%\\Need for Speed Heat\\SaveGame",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "re-revelations-2-save",
+                      "name":  "Resident Evil Revelations 2",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "287290",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "حفظ كامل لنسخة Steam PC (DATA0.DAT) — يفتح جميع الفصول والمحتويات.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/re-revelations-2-save.zip",
+                      "sha256":  "AE6D6918E256779B6315DF14681459BFCFA7263AB561B1F55743E48BDDF4496A",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
