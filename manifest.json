@@ -1,4 +1,4 @@
-﻿{
+{
     "schemaVersion":  1,
     "updatedAt":  "2027-01-02",
     "saves":  [
@@ -1458,6 +1458,289 @@
                                ],
                       "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/re-revelations-2-save.zip",
                       "sha256":  "AE6D6918E256779B6315DF14681459BFCFA7263AB561B1F55743E48BDDF4496A",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "resident-evil-2-remake-save",
+                      "name":  "Resident Evil 2 (2019)",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "883710",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يضم ملف النظام وفتح الإضافات (data00-1.bin) والحفظ التلقائي (data000.bin) والخانة 1 (data001Slot.bin) داخل win64_save. يُنصح بإيقاف Steam Cloud مؤقتاً قبل الاستبدال.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/resident-evil-2-remake-save.zip",
+                      "sha256":  "74B7C08B3EE3B645392CB9B1B01648F56A6BF677E1A0FDF0E86042110A180D0F",
+                      "savePath":  "%STEAM_REMOTE%\\win64_save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "resident-evil-3-remake-save",
+                      "name":  "Resident Evil 3 (2020)",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "952060",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يضم ملف النظام وفتح الإضافات (data00-1.bin) والحفظ التلقائي (data000.bin) والخانة 1 (data001Slot.bin) داخل win64_save. يُنصح بإيقاف Steam Cloud مؤقتاً قبل الاستبدال.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/resident-evil-3-remake-save.zip",
+                      "sha256":  "B5E94BAA7D79DAFE362D16E04A13F3BD47B8271002CC950EEE94FD037294454E",
+                      "savePath":  "%STEAM_REMOTE%\\win64_save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "resident-evil-4-remake-save",
+                      "name":  "Resident Evil 4 (2023)",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "2050650",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يضم ملف النظام وفتح الإضافات (data00-1.bin) والحفظ التلقائي (data000.bin) والخانة 1 (data001Slot.bin) داخل win64_save. يُنصح بإيقاف Steam Cloud مؤقتاً قبل الاستبدال.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/resident-evil-4-remake-save.zip",
+                      "sha256":  "AD30E3B9F07363DDB5D5EF9BDF7BEC6DFC8CEF892D91F801BED46CB79D32AECD",
+                      "savePath":  "%STEAM_REMOTE%\\win64_save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "resident-evil-village-save",
+                      "name":  "Resident Evil Village",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "1196590",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يضم ملف النظام وفتح الإضافات (data00-1.bin) والحفظ التلقائي (data000.bin) والخانة 1 (data001Slot.bin) داخل win64_save. يُنصح بإيقاف Steam Cloud مؤقتاً قبل الاستبدال.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/resident-evil-village-save.zip",
+                      "sha256":  "EE084A6C85982906D35B32301736596A04BCD1FB246E0A5FC42C0634D602826C",
+                      "savePath":  "%STEAM_REMOTE%\\win64_save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "resident-evil-requiem-save",
+                      "name":  "Resident Evil Requiem",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "3764200",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "يضم ملف النظام (data00-1.bin) والحفظ التلقائي (data000.bin) والخانة 1 (data001Slot.bin) داخل win64_save. يُنصح بإيقاف Steam Cloud مؤقتاً قبل الاستبدال.",
+                      "tags":  [
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/resident-evil-requiem-save.zip",
+                      "sha256":  "255E182FC585995D244583078E24C0217AF2FA6A1A9B011A90AFA83BF430667C",
+                      "savePath":  "%STEAM_REMOTE%\\win64_save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "elden-ring-save",
+                      "name":  "ELDEN RING",
+                      "title":  "ملف حفظ كامل (ER0000.sl2)",
+                      "steamAppId":  "1245620",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ ER0000.sl2 — ترتبط ملفات Elden Ring بـ SteamID وقد تتطلب أداة إعادة ربط أو استخدامها أوفلاين فقط.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/elden-ring-save.zip",
+                      "sha256":  "F82CEBE8D6952A22BF99C20566D22B95B81F60DE65A9677128FE2202940BF76F",
+                      "savePath":  "%APPDATA%\\EldenRing\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "nfs-carbon-save",
+                      "name":  "Need for Speed: Carbon",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  null,
+                      "coverUrl":  null,
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ PC للعبة Need for Speed: Carbon (مجلد AGhostly).",
+                      "tags":  [
+                                   "Racing",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nfs-carbon-save.zip",
+                      "sha256":  "EF484FE686D23B0FE3DDB7598386AB73DFE8EAE7C7F49C965A7AEEF93608E580",
+                      "savePath":  "%DOCUMENTS%\\NFS Carbon",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  false
+                  },
+                  {
+                      "id":  "cyberpunk-2077-endgame-save",
+                      "name":  "Cyberpunk 2077",
+                      "title":  "نقاط نهاية القصة — EndGame \u0026 PointOfNoReturn",
+                      "steamAppId":  "1091500",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+                      "author":  "yasmeen2001234",
+                      "sourceUrl":  "https://github.com/yasmeen2001234/game-save-collection",
+                      "version":  "1.0",
+                      "notes":  "يضم EndGameSave-0 و PointOfNoReturnSave-0/1 مع user.gls لنسخة PC.",
+                      "tags":  [
+                                   "Story",
+                                   "Endgame",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/cyberpunk-2077-endgame-save.zip",
+                      "sha256":  "A92C79A0AF36E8B3544CF38415603B5A03DCE70747707989F152012F10C873AE",
+                      "savePath":  "%SAVED_GAMES%\\CD Projekt Red\\Cyberpunk 2077",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "ghost-of-tsushima-save",
+                      "name":  "Ghost of Tsushima DIRECTOR\u0027S CUT",
+                      "title":  "ملف حفظ القصة — Story Save",
+                      "steamAppId":  "2215430",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
+                      "author":  "gitfateme",
+                      "sourceUrl":  "https://github.com/gitfateme/ghost_of_tsushima_save",
+                      "version":  "1.0",
+                      "notes":  "ملفات حفظ نسخة PC (Steam/Epic). يُنصح بإيقاف Steam Cloud قبل الاستبدال.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/ghost-of-tsushima-save.zip",
+                      "sha256":  "9C02349C86B06084CBC1052BEC40C3F585761C4C9761F2C9D33C925557C3B15F",
+                      "savePath":  "%DOCUMENTS%\\Ghost of Tsushima DIRECTOR\u0027S CUT\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "black-myth-wukong-ng4-save",
+                      "name":  "Black Myth: Wukong",
+                      "title":  "تخزينة تختيم كاملة (NG+4 — ArchiveSaveFile.9.sav)",
+                      "steamAppId":  "2358720",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+                      "author":  "lan257",
+                      "sourceUrl":  "https://github.com/lan257/BlackMythWukong_saved",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ تختيم كامل (NG+4) مع أغلب الأدوات والمعدات لنسخة PC.",
+                      "tags":  [
+                                   "Complete",
+                                   "NG+",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/black-myth-wukong-ng4-save.zip",
+                      "sha256":  "A6AE26CC110FF0C1FFDC8717D9A3FFD0EF92F04889D9847C3C390CD68E3169FF",
+                      "savePath":  "%GAME_DIR%\\b1\\Saved\\SaveGames\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "clair-obscur-exp33-goblu-save",
+                      "name":  "Clair Obscur: Expedition 33",
+                      "title":  "تخزينة مرحلة Goblu — SaveGames",
+                      "steamAppId":  "1903340",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/header.jpg",
+                      "author":  "yasmeen2001234",
+                      "sourceUrl":  "https://github.com/yasmeen2001234/game-save-collection",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ عند منطقة Goblu للعبة Clair Obscur: Expedition 33.",
+                      "tags":  [
+                                   "Story",
+                                   "فصول",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/clair-obscur-exp33-goblu-save.zip",
+                      "sha256":  "EBCD16BB9058F970A5CE056EA7136105853DB6BDC75605DBBD65F35BE1994D62",
+                      "savePath":  "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "lies-of-p-save",
+                      "name":  "Lies of P",
+                      "title":  "ملف حفظ القصة — SaveGames",
+                      "steamAppId":  "1627720",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg",
+                      "author":  "Arseniy111-hub",
+                      "sourceUrl":  "https://github.com/Arseniy111-hub/MyGameSaves",
+                      "version":  "1.0",
+                      "notes":  "مجلد SaveGames لنسخة PC (Steam). خذ نسخة احتياطية قبل الاستبدال.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/lies-of-p-save.zip",
+                      "sha256":  "E86BE624C4BCAE3B4613088F36D4AB37DB658A930D0E7C13C559B6653B8D742E",
+                      "savePath":  "%GAME_DIR%\\LiesofP\\Saved\\SaveGames",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "monster-hunter-world-save",
+                      "name":  "Monster Hunter: World",
+                      "title":  "ملف حفظ كامل (savedata1000)",
+                      "steamAppId":  "582010",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "ملف savedata1000 بحجم ~11MB — قد يحتاج تطابق SteamID عند الاستخدام أونلاين.",
+                      "tags":  [
+                                   "RPG",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/monster-hunter-world-save.zip",
+                      "sha256":  "285518529DEA2A8FAEBB8709CB4014B9CC3B8B774E72BEBE46DE599D21B50FB3",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "forza-horizon-5-save",
+                      "name":  "Forza Horizon 5",
+                      "title":  "ملف حفظ Steam Remote",
+                      "steamAppId":  "1551360",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "ملفات الحفظ داخل مجلد Steam remote لنسخة PC. يُنصح بإيقاف Steam Cloud مؤقتاً.",
+                      "tags":  [
+                                   "Racing",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/forza-horizon-5-save.zip",
+                      "sha256":  "0BE2ADE88345BB455E6423B7A349D98986FB548B8664DD53915472E38180436B",
                       "savePath":  "%STEAM_REMOTE%",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
