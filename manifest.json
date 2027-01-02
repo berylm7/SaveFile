@@ -1301,6 +1301,86 @@
                       "savePath":  "%DOCUMENTS%\\My Games\\Octopath_Traveler2\\Steam\\*\\SaveGames",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "celeste-save",
+                      "name":  "Celeste",
+                      "title":  "تخزينة القصة (0.celeste + 1.celeste)",
+                      "steamAppId":  "504230",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "ملفا حفظ بصيغة XML (بدون ملف settings.celeste حتى لا تتغير إعداداتك).",
+                      "tags":  [
+                                   "Indie",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/celeste-save.zip",
+                      "sha256":  "3E0C8335F76F03E8A41E0092C3659629AEC086FF5B19E674C9DF0A3B2B186869",
+                      "savePath":  "%GAME_DIR%\\Saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "hotline-miami-save",
+                      "name":  "Hotline Miami",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "219150",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف SaveData.sav كامل لنسخة PC — يتيح اختيار الفصول والمحتوى داخل اللعبة.",
+                      "tags":  [
+                                   "Complete",
+                                   "Indie"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/hotline-miami-save.zip",
+                      "sha256":  "7650B5C1B227F44141CDACAF15126CA9ED6C1BE75025CA40ECA1911FFEA069DC",
+                      "savePath":  "%DOCUMENTS%\\My Games\\HotlineMiami",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "hotline-miami-2-save",
+                      "name":  "Hotline Miami 2: Wrong Number",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  "274170",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274170/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف savedata.vfs كامل لنسخة PC — يفتح جميع الفصول داخل اللعبة.",
+                      "tags":  [
+                                   "Complete",
+                                   "Indie"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/hotline-miami-2-save.zip",
+                      "sha256":  "43EBBBC0139AFB3961A35FCA9544665E6CCF650226096DCD862EB1C72406377E",
+                      "savePath":  "%DOCUMENTS%\\My Games\\HotlineMiami2",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "dead-cells-save",
+                      "name":  "Dead Cells",
+                      "title":  "تخزينة تقدم متقدمة (user_0.dat)",
+                      "steamAppId":  "588650",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
+                      "author":  "Zaphodious",
+                      "sourceUrl":  "https://github.com/Zaphodious/dcsave",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ الخانة الأولى (user_0.dat) لنسخة Steam PC.",
+                      "tags":  [
+                                   "Roguelike",
+                                   "Indie"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/dead-cells-save.zip",
+                      "sha256":  "9E7D0A36A4D0864546F867E1A85809303429AF83C7A482DEF9A9CF7AF942D7EB",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
