@@ -1221,6 +1221,86 @@
                       "savePath":  "%STEAM_REMOTE%",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "oblivion-save",
+                      "name":  "The Elder Scrolls IV: Oblivion",
+                      "title":  "تخزينتان للقصة (ESS)",
+                      "steamAppId":  "22330",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22330/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "آخر تخزينتين يدويتين (.ess) قابلة للنقل مباشرة بدون ربط حساب.",
+                      "tags":  [
+                                   "RPG",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/oblivion-save.zip",
+                      "sha256":  "BFB9304DE58C7EDA9B599D13474513551CD88FC0F0D4DAAD552FB840380AC75E",
+                      "savePath":  "%DOCUMENTS%\\My Games\\Oblivion\\Saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mass-effect-andromeda-save",
+                      "name":  "Mass Effect: Andromeda",
+                      "title":  "حزمة تخزينات القصة (18 ملفاً)",
+                      "steamAppId":  "1238000",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238000/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "تتضمن ملفات AutoSave وManualSave لنقاط متعددة من القصة.",
+                      "tags":  [
+                                   "RPG",
+                                   "Story"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mass-effect-andromeda-save.zip",
+                      "sha256":  "F72B17D50CCEA43C464AAFA0E296BF9619A4155EC2E64733A2C927039E8B1C5D",
+                      "savePath":  "%DOCUMENTS%\\BioWare\\Mass Effect Andromeda\\Save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "darksiders-2-save",
+                      "name":  "Darksiders II",
+                      "title":  "ملفات حفظ القصة (dssave0 + dssave4)",
+                      "steamAppId":  "388410",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388410/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "ملفات حفظ القصة (dssave0.dsav وdssave4.dsav) — قابلة للنقل مباشرة.",
+                      "tags":  [
+                                   "Action",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/darksiders-2-save.zip",
+                      "sha256":  "E14FC66F477F9510B9264B867C9DFADC065F2A412BDF77E10510D0BED298F087",
+                      "savePath":  "%DOCUMENTS%\\My Games\\Darksiders2\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "octopath-traveler-2-save",
+                      "name":  "Octopath Traveler II",
+                      "title":  "حزمة 5 خانات حفظ (SaveData0–4)",
+                      "steamAppId":  "1971650",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/header.jpg",
+                      "author":  "kingronjan",
+                      "sourceUrl":  "https://github.com/kingronjan/checkpointhub",
+                      "version":  "1.0",
+                      "notes":  "تتضمن SaveData0 إلى SaveData4 بالإضافة إلى SystemData.sav.",
+                      "tags":  [
+                                   "RPG",
+                                   "5 Slots"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/octopath-traveler-2-save.zip",
+                      "sha256":  "07CE1FFEDAD77A5E290F0B3D656DC5844F97D76AA92E40E4F7126089B0173034",
+                      "savePath":  "%DOCUMENTS%\\My Games\\Octopath_Traveler2\\Steam\\*\\SaveGames",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
