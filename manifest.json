@@ -1,6 +1,6 @@
-{
+﻿{
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-30",
+    "updatedAt":  "2027-01-02",
     "saves":  [
                   {
                       "id":  "rdr2-chapter-2",
@@ -1139,6 +1139,86 @@
                       "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/subnautica-slot-0.zip",
                       "sha256":  "49E2D983CF5D7CED2A4BF900DF3C05B9C1305CF785349654634F896DAB5224AF",
                       "savePath":  "%GAME_DIR%\\SNAppData\\SavedGames",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "witcher-3-manual-saves",
+                      "name":  "The Witcher 3: Wild Hunt",
+                      "title":  "تخزينات يدوية للقصة (Manual Saves)",
+                      "steamAppId":  "292030",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "تخزينتان يدويتان مع صور المعاينة (بدون ملفات إعدادات الشاشة أو التحكم) — قابلة للنقل مباشرة.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/witcher-3-save.zip",
+                      "sha256":  "44A4B2D3E18A49C7A32A468FCD0BE2EB796D3D08E7BE306BBF7646B0023EA194",
+                      "savePath":  "%DOCUMENTS%\\The Witcher 3\\gamesaves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "gta-v-story-saves",
+                      "name":  "Grand Theft Auto V",
+                      "title":  "حزمة 12 خانة حفظ للقصة (Story Mode)",
+                      "steamAppId":  "271590",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "تتضمن SGTA50000 حتى SGTA50010 بالإضافة إلى SGTA50015 (وضع القصة فقط — بدون ملفات النسخ الاحتياطي).",
+                      "tags":  [
+                                   "Story",
+                                   "12 Slots"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/gta-v-story-saves.zip",
+                      "sha256":  "02EDAA9A0C7BDB5CB043AEE2901A3650958BCBB008D570A0426C19A3EE0365C0",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\GTA V\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "just-cause-3-save",
+                      "name":  "Just Cause 3",
+                      "title":  "ملف حفظ القصة والتقدم (PC)",
+                      "steamAppId":  "225540",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225540/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "حفظ كامل لبيانات التقدم والترقيات والمهام (بدون ملفات الإعدادات).",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/just-cause-3-save.zip",
+                      "sha256":  "B8ECD640B2D13B7B232C0FD9E49F2650263894CC02D8BA1B23C18448B2F5867F",
+                      "savePath":  "%DOCUMENTS%\\Square Enix\\Just Cause 3\\Saves\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "just-cause-4-save",
+                      "name":  "Just Cause 4",
+                      "title":  "ملف حفظ القصة والتجميعات (PC)",
+                      "steamAppId":  "517630",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/517630/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "حفظ كامل للتقدم والمهام والتجميعات (بدون ملفات الإعدادات المحلية).",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/just-cause-4-save.zip",
+                      "sha256":  "D451E8263E19E10E86B2F4ED204209B7141D73C55F03C5F3197832CF5B42FB00",
+                      "savePath":  "%STEAM_REMOTE%",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
                   }
