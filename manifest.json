@@ -1953,6 +1953,209 @@
                       "savePath":  "%DOCUMENTS%\\Rockstar Games\\GTA V\\Profiles\\*",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "mad-max-save",
+                      "name":  "Mad Max",
+                      "title":  "ملف حفظ القصة (GameSave01.sav)",
+                      "steamAppId":  "234140",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234140/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ GameSave01.sav لنسخة PC داخل مجلد Backup Saves.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/mad-max-save.zip",
+                      "sha256":  "A1C817C362BC2DBAF75D224A2EFA5CDC42539F2E792202AC30F7310460C3F37B",
+                      "savePath":  "%DOCUMENTS%\\WB Games\\Mad Max\\Backup Saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "dragon-age-inquisition-save",
+                      "name":  "Dragon Age: Inquisition",
+                      "title":  "ملف حفظ القصة — Save",
+                      "steamAppId":  "1222690",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222690/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "مجلد Save للعبة Dragon Age: Inquisition لنسخة PC.",
+                      "tags":  [
+                                   "RPG",
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/dragon-age-inquisition-save.zip",
+                      "sha256":  "53FA5F96ABD3C2B01644236996D117B750B2C163D9AB416113829B5098E20FE9",
+                      "savePath":  "%DOCUMENTS%\\BioWare\\Dragon Age Inquisition\\Save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "assassins-creed-save",
+                      "name":  "Assassin\u0027s Creed",
+                      "title":  "ملف حفظ القصة — Saved Games",
+                      "steamAppId":  "15100",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15100/header.jpg",
+                      "author":  "martinfosby",
+                      "sourceUrl":  "https://github.com/martinfosby/game-saves",
+                      "version":  "1.0",
+                      "notes":  "ملفات حفظ الجزء الأول من Assassin\u0027s Creed لنسخة PC.",
+                      "tags":  [
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/assassins-creed-save.zip",
+                      "sha256":  "42BC65F3412EDBB51D9385F337F6D26A5F4EE58CAE9A02524EB43E66CC62C6AA",
+                      "savePath":  "%APPDATA%\\Ubisoft\\Assassin\u0027s Creed\\Saved Games",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  false
+                  },
+                  {
+                      "id":  "stranger-of-paradise-ffo-save",
+                      "name":  "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
+                      "title":  "ملف حفظ Steam — Complete Save",
+                      "steamAppId":  "1358700",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1358700/header.jpg",
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملفات حفظ نسخة Steam داخل مجلد المستخدم.",
+                      "tags":  [
+                                   "RPG",
+                                   "Complete",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/stranger-of-paradise-ffo-save.zip",
+                      "sha256":  "D76B23D7B6465C2A34EDB38A3A6DF38A385EE6BA1C6F4C84D78D59702483143E",
+                      "savePath":  "%DOCUMENTS%\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN\\Steam\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "rage-2-save",
+                      "name":  "Rage 2",
+                      "title":  "ملفات حفظ القصة (GameSave 01–05)",
+                      "steamAppId":  "548570",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548570/header.jpg",
+                      "author":  "yasmeen2001234",
+                      "sourceUrl":  "https://github.com/yasmeen2001234/game-save-collection",
+                      "version":  "1.0",
+                      "notes":  "خانات حفظ القصة GameSave01.sav إلى GameSave05.sav لنسخة PC.",
+                      "tags":  [
+                                   "Action",
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/rage-2-save.zip",
+                      "sha256":  "08F1646DF705CB1D0FFB58F501DE5ED852BA5F1023A99D89EE52C62D495A263E",
+                      "savePath":  "%SAVED_GAMES%\\id Software\\Rage 2\\Saves",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "forza-horizon-4-save",
+                      "name":  "Forza Horizon 4",
+                      "title":  "ملف حفظ Steam Remote",
+                      "steamAppId":  "1293830",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1293830/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "ملفات الحفظ داخل مجلد Steam remote لنسخة PC. يُنصح بإيقاف Steam Cloud مؤقتاً.",
+                      "tags":  [
+                                   "Racing",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/forza-horizon-4-save.zip",
+                      "sha256":  "9470B1AB0FAA6515FB37358BB9BF58B3B436E91883E575DF328622832B94455B",
+                      "savePath":  "%STEAM_REMOTE%",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "nfs-most-wanted-2005-save",
+                      "name":  "Need for Speed: Most Wanted (2005)",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  null,
+                      "coverUrl":  null,
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ نسخة PC الكلاسيكية (Ghostly) داخل NFS Most Wanted.",
+                      "tags":  [
+                                   "Racing",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nfs-most-wanted-2005-save.zip",
+                      "sha256":  "AF4914439D08158FC1C39C51AE459C13F80F461D856520D5369C559F7079D140",
+                      "savePath":  "%DOCUMENTS%\\NFS Most Wanted",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  false
+                  },
+                  {
+                      "id":  "nfs-underground-2-save",
+                      "name":  "Need for Speed: Underground 2",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  null,
+                      "coverUrl":  null,
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ نسخة PC الكلاسيكية (Ghostly) داخل NFS Underground 2.",
+                      "tags":  [
+                                   "Racing",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nfs-underground-2-save.zip",
+                      "sha256":  "7CD61517DA97B358309C1CDAE02C218C45C77763F3AF76CC172807E0D4F8834A",
+                      "savePath":  "%LOCALAPPDATA%\\NFS Underground 2",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  false
+                  },
+                  {
+                      "id":  "nfs-underground-save",
+                      "name":  "Need for Speed: Underground",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  null,
+                      "coverUrl":  null,
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ نسخة PC الكلاسيكية داخل NFS Underground.",
+                      "tags":  [
+                                   "Racing",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nfs-underground-save.zip",
+                      "sha256":  "E2CC6748023BEFD80BBF039392715F95CFED1ABE2C6F779E804383B6E732DF7F",
+                      "savePath":  "%PROGRAMDATA%\\NFS Underground",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  false
+                  },
+                  {
+                      "id":  "nfs-undercover-save",
+                      "name":  "Need for Speed: Undercover",
+                      "title":  "ملف حفظ مكتمل — Complete Save",
+                      "steamAppId":  null,
+                      "coverUrl":  null,
+                      "author":  "GhostlyDark",
+                      "sourceUrl":  "https://github.com/GhostlyDark/Savegames",
+                      "version":  "1.0",
+                      "notes":  "ملف حفظ نسخة PC الكلاسيكية (Ghostly) داخل NFS Undercover.",
+                      "tags":  [
+                                   "Racing",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/nfs-undercover-save.zip",
+                      "sha256":  "A47C252B9C507FC2AEDE7F5DCCBAA9FB8A9A3DED931D11A4DD559FA0AF015E9D",
+                      "savePath":  "%DOCUMENTS%\\NFS Undercover",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  false
                   }
               ]
 }
