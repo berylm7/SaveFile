@@ -1744,6 +1744,215 @@
                       "savePath":  "%STEAM_REMOTE%",
                       "archiveType":  "zip",
                       "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "elden-ring-after-fire-giant",
+                      "name":  "ELDEN RING",
+                      "title":  "بعد عملاق النار — After Fire Giant",
+                      "steamAppId":  "1245620",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+                      "author":  "Arseniy111-hub",
+                      "sourceUrl":  "https://github.com/Arseniy111-hub/MyGameSaves",
+                      "version":  "1.0",
+                      "notes":  "تخزينة ER0000.sl2 مباشرة بعد هزيمة عملاق النار. ترتبط ملفات Elden Ring بـ SteamID — استخدمها أوفلاين أو مع أداة إعادة ربط.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/elden-ring-after-fire-giant.zip",
+                      "sha256":  "C5BB76C8AD10DFB66C8F6DD7F6AC9B67B592373BBE1431925DF4D722E522D314",
+                      "savePath":  "%APPDATA%\\EldenRing\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "elden-ring-frenzied-flame-ending",
+                      "name":  "ELDEN RING",
+                      "title":  "نهاية سيد اللهب الهائج — Lord of Frenzied Flame",
+                      "steamAppId":  "1245620",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+                      "author":  "Arseniy111-hub",
+                      "sourceUrl":  "https://github.com/Arseniy111-hub/MyGameSaves",
+                      "version":  "1.0",
+                      "notes":  "تخزينة ER0000.sl2 جاهزة لنهاية Lord of Frenzied Flame. ترتبط بـ SteamID — استخدمها أوفلاين أو مع أداة إعادة ربط.",
+                      "tags":  [
+                                   "فصول",
+                                   "Endgame",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/elden-ring-frenzied-flame-ending.zip",
+                      "sha256":  "4CB33C5E9F0CFAE449D17E6DD77DAA15664A4FACA5B185F83513A4467C0F0151",
+                      "savePath":  "%APPDATA%\\EldenRing\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "elden-ring-ranni-ending",
+                      "name":  "ELDEN RING",
+                      "title":  "نهاية ريني — Age of Stars (Ranni)",
+                      "steamAppId":  "1245620",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+                      "author":  "Arseniy111-hub",
+                      "sourceUrl":  "https://github.com/Arseniy111-hub/MyGameSaves",
+                      "version":  "1.0",
+                      "notes":  "تخزينة ER0000.sl2 جاهزة لنهاية ريني (Age of Stars). ترتبط بـ SteamID — استخدمها أوفلاين أو مع أداة إعادة ربط.",
+                      "tags":  [
+                                   "فصول",
+                                   "Endgame",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/elden-ring-ranni-ending.zip",
+                      "sha256":  "3FFD7EFEEA8105658A2671BE4194A0B1DB0A5BA73111005AAEA87E1D8DA8B2D1",
+                      "savePath":  "%APPDATA%\\EldenRing\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "black-myth-wukong-ng4-start",
+                      "name":  "Black Myth: Wukong",
+                      "title":  "بداية NG+4 — Four Cycles Start",
+                      "steamAppId":  "2358720",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+                      "author":  "lan257",
+                      "sourceUrl":  "https://github.com/lan257/BlackMythWukong_saved",
+                      "version":  "1.0",
+                      "notes":  "تخزينة بداية الدورة الرابعة (NG+4) لنسخة PC.",
+                      "tags":  [
+                                   "فصول",
+                                   "NG+",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/black-myth-wukong-ng4-start.zip",
+                      "sha256":  "89087D26FE6D994750C41C3AC412E34D18B950B279F0E952E293FD6ABEA87D6B",
+                      "savePath":  "%GAME_DIR%\\b1\\Saved\\SaveGames\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "black-myth-wukong-ng5-complete",
+                      "name":  "Black Myth: Wukong",
+                      "title":  "تختيم NG+5 — Five Cycles Complete",
+                      "steamAppId":  "2358720",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+                      "author":  "lan257",
+                      "sourceUrl":  "https://github.com/lan257/BlackMythWukong_saved",
+                      "version":  "1.0",
+                      "notes":  "تخزينة تختيم الدورة الخامسة (NG+5) لنسخة PC.",
+                      "tags":  [
+                                   "فصول",
+                                   "NG+",
+                                   "Complete"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/black-myth-wukong-ng5-complete.zip",
+                      "sha256":  "95244EFF03A6005D8C8BE35B93309AB45BD187AB77383BB402F32FE83B57174B",
+                      "savePath":  "%GAME_DIR%\\b1\\Saved\\SaveGames\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "black-myth-wukong-ng6-start",
+                      "name":  "Black Myth: Wukong",
+                      "title":  "بداية NG+6 — Six Cycles Start",
+                      "steamAppId":  "2358720",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+                      "author":  "lan257",
+                      "sourceUrl":  "https://github.com/lan257/BlackMythWukong_saved",
+                      "version":  "1.0",
+                      "notes":  "تخزينة بداية الدورة السادسة (NG+6) لنسخة PC.",
+                      "tags":  [
+                                   "فصول",
+                                   "NG+",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/black-myth-wukong-ng6-start.zip",
+                      "sha256":  "8A4DB68A3E3C613E81AAC239F20B8361D2611248DCCC44BB3D7F6EEE9C15369B",
+                      "savePath":  "%GAME_DIR%\\b1\\Saved\\SaveGames\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "sekiro-ng-plus-start",
+                      "name":  "Sekiro: Shadows Die Twice",
+                      "title":  "بداية NG+ — Start",
+                      "steamAppId":  "814380",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+                      "author":  "Arseniy111-hub",
+                      "sourceUrl":  "https://github.com/Arseniy111-hub/MyGameSaves",
+                      "version":  "1.0",
+                      "notes":  "تخزينة بداية NG+ للعبة Sekiro: Shadows Die Twice (S0000.sl2).",
+                      "tags":  [
+                                   "فصول",
+                                   "NG+",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/sekiro-ng-plus-start.zip",
+                      "sha256":  "D0EBE208BE5822ECC635F4E3BE2D883A88817A1BCB36F65DBC675CAB1BEFF2E0",
+                      "savePath":  "%APPDATA%\\Sekiro\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "cyberpunk-2077-manual-saves",
+                      "name":  "Cyberpunk 2077",
+                      "title":  "تخزينات يدوية — ManualSave 3–14",
+                      "steamAppId":  "1091500",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+                      "author":  "yasmeen2001234",
+                      "sourceUrl":  "https://github.com/yasmeen2001234/game-save-collection",
+                      "version":  "1.0",
+                      "notes":  "حزمة 12 نقطة حفظ يدوية (ManualSave-3 إلى ManualSave-14) مع user.gls لنسخة PC.",
+                      "tags":  [
+                                   "فصول",
+                                   "Story",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/cyberpunk-2077-manual-saves.zip",
+                      "sha256":  "F4A8AC7142528D17736DC73A0392A8C170F8987995F56D7C5BC8B89D70852B6D",
+                      "savePath":  "%SAVED_GAMES%\\CD Projekt Red\\Cyberpunk 2077",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "resident-evil-requiem-alt-slots",
+                      "name":  "Resident Evil Requiem",
+                      "title":  "خانات بديلة — Alt Slots (010–015)",
+                      "steamAppId":  "3764200",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/header.jpg",
+                      "author":  "yasmeen2001234",
+                      "sourceUrl":  "https://github.com/yasmeen2001234/game-save-collection",
+                      "version":  "1.0",
+                      "notes":  "مجموعة خانات حفظ بديلة (data00-1.bin, data000.bin, data001Slot.bin, data010Slot..015Slot.bin) داخل win64_save.",
+                      "tags":  [
+                                   "فصول",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/resident-evil-requiem-alt-slots.zip",
+                      "sha256":  "474C7CC0801B4C44DCD8F11F5EB79B871C9151F7D09FD7D900AF66851140EF12",
+                      "savePath":  "%STEAM_REMOTE%\\win64_save",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
+                  },
+                  {
+                      "id":  "gta-v-alt-profile-save",
+                      "name":  "Grand Theft Auto V",
+                      "title":  "بروفايل بديل — Alt Profile Slots",
+                      "steamAppId":  "271590",
+                      "coverUrl":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg",
+                      "author":  "Ashenoy64",
+                      "sourceUrl":  "https://github.com/Ashenoy64/GameSaves",
+                      "version":  "1.0",
+                      "notes":  "بروفايل حفظ ثانٍ لنسخة PC (بديل لبروفايل GTA5 الرئيسي).",
+                      "tags":  [
+                                   "Story",
+                                   "Slots",
+                                   "PC"
+                               ],
+                      "downloadUrl":  "https://raw.githubusercontent.com/berylm7/SaveFile/main/files/gta-v-alt-profile-save.zip",
+                      "sha256":  "AF8651B69717C045C6ACBB3E1418F07E26F70BD638CC89D9CD9777BC3BD4D690",
+                      "savePath":  "%DOCUMENTS%\\Rockstar Games\\GTA V\\Profiles\\*",
+                      "archiveType":  "zip",
+                      "steamCloudWarning":  true
                   }
               ]
 }
